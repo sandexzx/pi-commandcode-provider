@@ -1,4 +1,4 @@
-export const COMMAND_CODE_CLI_VERSION = "1.100.1"
+export const COMMAND_CODE_CLI_VERSION = "1.100.4"
 
 export type CommandCodeInputType = "text" | "image"
 export type CommandCodeReasoningEffort =
@@ -11,7 +11,7 @@ export type CommandCodeReasoningEffort =
   | "max"
 
 /**
- * Generated from command-code@1.100.1 by `npm run sync:commandcode-catalog`.
+ * Generated from command-code@1.100.4 by `npm run sync:commandcode-catalog`.
  * Do not edit manually.
  */
 export const MODEL_INPUT_MODALITIES: Readonly<Record<string, readonly CommandCodeInputType[]>> = {
@@ -24,9 +24,11 @@ export const MODEL_INPUT_MODALITIES: Readonly<Record<string, readonly CommandCod
   "claude-opus-4-8": ["text", "image"],
   "claude-opus-5": ["text", "image"],
   "claude-opus-5-5": ["text", "image"],
+  "claude-opus-5-6": ["text", "image"],
   "claude-sonnet-4-6": ["text", "image"],
   "claude-sonnet-5": ["text", "image"],
   "claude-sonnet-5-5": ["text", "image"],
+  "claude-sonnet-5-6": ["text", "image"],
   "deepseek/deepseek-v4-flash-vision-exp": ["text", "image"],
   "deepseek/deepseek-v4.1-flash": ["text", "image"],
   "deepseek/deepseek-v4.1-flash-fast": ["text", "image"],
@@ -70,11 +72,11 @@ export const MODEL_INPUT_MODALITIES: Readonly<Record<string, readonly CommandCod
   "mistral/mistral-5-nano": ["text", "image"],
   "mistral/mistral-large-4": ["text", "image"],
   "moonshotai/Kimi-K2.5": ["text", "image"],
-  "moonshotai/Kimi-K2.6": ["text", "image"],
   "moonshotai/Kimi-K2.7-Code": ["text", "image"],
   "moonshotai/Kimi-K2.7-Code-Highspeed": ["text", "image"],
   "moonshotai/Kimi-K3": ["text", "image"],
   "moonshotai/Kimi-K3.1-Pro": ["text", "image"],
+  "moonshotai/Kimi-K3.2-Flash": ["text", "image"],
   "nvidia/nemotron-3.5-super-vl": ["text", "image"],
   "ornith/ornith-1.5-122b": ["text", "image"],
   "Qwen/Qwen3.6-Plus": ["text", "image"],
@@ -92,8 +94,10 @@ export const MODEL_INPUT_MODALITIES: Readonly<Record<string, readonly CommandCod
   "stepfun/Step-3.7-Flash": ["text", "image"],
   "stepfun/Step-5": ["text", "image"],
   "subquadratic/subq-savant-1.4": ["text", "image"],
+  "subquadratic/subq-savant-1.5": ["text", "image"],
   "tencent/hy4": ["text", "image"],
   "tencent/hy4-flash": ["text", "image"],
+  "tencent/hy4.1-flash": ["text", "image"],
   "thinkingmachines/inkling": ["text", "image"],
   "thinkingmachines/inkling-2-mini": ["text", "image"],
   "thinkingmachines/inkling-2-small": ["text", "image"],
@@ -119,9 +123,11 @@ export const MODEL_REASONING: Readonly<Record<string, true>> = {
   "claude-opus-4-8": true,
   "claude-opus-5": true,
   "claude-opus-5-5": true,
+  "claude-opus-5-6": true,
   "claude-sonnet-4-6": true,
   "claude-sonnet-5": true,
   "claude-sonnet-5-5": true,
+  "claude-sonnet-5-6": true,
   "deepseek/deepseek-v4-flash": true,
   "deepseek/deepseek-v4-flash-fast": true,
   "deepseek/deepseek-v4-flash-vision-exp": true,
@@ -174,6 +180,7 @@ export const MODEL_REASONING: Readonly<Record<string, true>> = {
   "moonshotai/Kimi-K2.7-Code-Highspeed": true,
   "moonshotai/Kimi-K3": true,
   "moonshotai/Kimi-K3.1-Pro": true,
+  "moonshotai/Kimi-K3.2-Flash": true,
   "nvidia/nemotron-3-ultra-550b-a55b": true,
   "nvidia/nemotron-3.5-super-vl": true,
   "ornith/ornith-1.5-122b": true,
@@ -198,10 +205,12 @@ export const MODEL_REASONING: Readonly<Record<string, true>> = {
   "stepfun/Step-3.7-Flash": true,
   "stepfun/Step-5": true,
   "subquadratic/subq-savant-1.4": true,
+  "subquadratic/subq-savant-1.5": true,
   "tencent/hy3-paid": true,
   "tencent/hy4": true,
   "tencent/hy4-flash": true,
   "tencent/hy4-preview": true,
+  "tencent/hy4.1-flash": true,
   "thinkingmachines/inkling": true,
   "thinkingmachines/inkling-2-mini": true,
   "thinkingmachines/inkling-2-small": true,
@@ -220,7 +229,6 @@ export const MODEL_REASONING: Readonly<Record<string, true>> = {
 }
 
 export const MODEL_EFFORTS: Readonly<Record<string, readonly CommandCodeReasoningEffort[]>> = {
-  "amazon/ergo-1.0": ["low", "medium", "high", "xhigh", "max"],
   "claude-fable-5": ["low", "medium", "high", "xhigh", "max"],
   "claude-fable-5-1": ["low", "medium", "high", "xhigh", "max"],
   "claude-fable-5-2": ["low", "medium", "high", "xhigh", "max"],
@@ -229,9 +237,11 @@ export const MODEL_EFFORTS: Readonly<Record<string, readonly CommandCodeReasonin
   "claude-opus-4-8": ["low", "medium", "high", "xhigh", "max"],
   "claude-opus-5": ["low", "medium", "high", "xhigh", "max"],
   "claude-opus-5-5": ["low", "medium", "high", "xhigh", "max"],
+  "claude-opus-5-6": ["low", "medium", "high", "xhigh", "max"],
   "claude-sonnet-4-6": ["low", "medium", "high", "xhigh", "max"],
   "claude-sonnet-5": ["low", "medium", "high", "xhigh", "max"],
   "claude-sonnet-5-5": ["low", "medium", "high", "xhigh", "max"],
+  "claude-sonnet-5-6": ["low", "medium", "high", "xhigh", "max"],
   "deepseek/deepseek-v4-flash": ["off", "high", "max"],
   "deepseek/deepseek-v4-flash-fast": ["low", "high", "max"],
   "deepseek/deepseek-v4-flash-vision-exp": ["off", "high", "max"],
@@ -281,6 +291,7 @@ export const MODEL_EFFORTS: Readonly<Record<string, readonly CommandCodeReasonin
   "mistral/mistral-large-4": ["low", "medium", "high"],
   "moonshotai/Kimi-K3": ["low", "high", "max"],
   "moonshotai/Kimi-K3.1-Pro": ["low", "high", "max"],
+  "moonshotai/Kimi-K3.2-Flash": ["low", "medium", "high", "xhigh", "max"],
   "nvidia/nemotron-3.5-super-vl": ["low", "medium", "high"],
   "Qwen/Qwen3.8-27B": ["low", "medium", "xhigh"],
   "Qwen/Qwen3.8-Flash": ["low", "medium", "xhigh"],
@@ -295,9 +306,11 @@ export const MODEL_EFFORTS: Readonly<Record<string, readonly CommandCodeReasonin
   "stealth/glyph-cluster:free": ["low", "medium", "high", "xhigh"],
   "stepfun/Step-5": ["low", "medium", "high", "xhigh", "max"],
   "subquadratic/subq-savant-1.4": ["low", "high", "max"],
+  "subquadratic/subq-savant-1.5": ["low", "high", "max"],
   "tencent/hy4": ["low", "medium", "high"],
   "tencent/hy4-flash": ["off", "high"],
   "tencent/hy4-preview": ["low", "medium", "high"],
+  "tencent/hy4.1-flash": ["off", "high"],
   "thinkingmachines/inkling-2-mini": ["off", "low", "medium", "high", "max"],
   "thinkingmachines/inkling-2-small": ["low", "medium", "high", "max"],
   "xai/grok-4.5": ["low", "medium", "high"],
